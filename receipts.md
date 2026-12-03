@@ -687,3 +687,10 @@ All 24 public URLs now hold Wayback captures.
 
 ## 2026-10-28T03:17:30Z
 - https://explainvalue.ai/sitemap.xml -> https://web.archive.org/web/20261028031703/https://explainvalue.ai/sitemap.xml
+
+## 2026-12-03T03:19:07Z
+- https://explainvalue.ai/blog/ci-steady-insurer-december-2026 -> https://web.archive.org/web/20261203031723/https://explainvalue.ai/blog/ci-steady-insurer-december-2026
+- https://explainvalue.ai/blog -> https://web.archive.org/web/20261203031732/https://explainvalue.ai/blog
+- https://explainvalue.ai/sitemap.xml — submit failed: 429 Client Error: TOO MANY REQUESTS for url: https://web.archive.org/save
+- https://explainvalue.ai/blog/analyst-judgment-at-scale-december-2026 -> https://web.archive.org/web/20261203031755/https://explainvalue.ai/blog/analyst-judgment-at-scale-december-2026
+- https://github.com/explainvalue/blog-mirror/commits/main -> https://web.archive.org/web/20261203031851/https://github.com/explainvalue/blog-mirror/commits/main
