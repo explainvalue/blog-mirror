@@ -130,3 +130,9 @@ The posts that follow, one name at a time, are the tip of the iceberg. Under eac
 ---
 
 *A note on process: this post was written in collaboration with an AI assistant. That should surprise no one — an automated analyst pipeline is what this site is. The valuation models, the numbers, and the agents that recheck each kept name come from that pipeline; the assistant also helped assemble the fact base, check claims against the record, and draft passages of this post. The thesis, the judgment calls, and the final words are mine. It ships under my name because the responsibility is mine — including any errors.*
+
+---
+
+## Update — lenders' credit losses are now charged (posted December 3, 2026)
+
+One question about our own definition is now charged, not just shown: when a company lends to its customers, we subtract the losses on those loans from the cash flow we value. That cash flow already counted the interest on the loans but never saw their losses. We found this while researching PayPal. It lowered PayPal's value but did not change which names made the cut.
