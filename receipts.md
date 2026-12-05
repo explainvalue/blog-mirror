@@ -701,3 +701,9 @@ All 24 public URLs now hold Wayback captures.
 - https://explainvalue.ai/blog -> https://web.archive.org/web/20261204031733/https://explainvalue.ai/blog
 - https://explainvalue.ai/sitemap.xml — submit failed: 429 Client Error: TOO MANY REQUESTS for url: https://web.archive.org/save
 - https://github.com/explainvalue/blog-mirror/commits/main -> https://web.archive.org/web/20261204031813/https://github.com/explainvalue/blog-mirror/commits/main
+
+## 2026-12-05T03:18:39Z
+- https://explainvalue.ai/blog/deck-priced-to-shrink-december-2026 -> https://web.archive.org/web/20261205031713/https://explainvalue.ai/blog/deck-priced-to-shrink-december-2026
+- https://explainvalue.ai/sitemap.xml -> https://web.archive.org/web/20261205031729/https://explainvalue.ai/sitemap.xml
+- https://github.com/explainvalue/blog-mirror/commits/main — submit failed: 429 Client Error: TOO MANY REQUESTS for url: https://web.archive.org/save
+- https://explainvalue.ai/blog -> https://web.archive.org/web/20261205031821/https://explainvalue.ai/blog
