@@ -136,3 +136,7 @@ The posts that follow, one name at a time, are the tip of the iceberg. Under eac
 ## Update — lenders' credit losses are now charged (posted December 3, 2026)
 
 One question about our own definition is now charged, not just shown: when a company lends to its customers, we subtract the losses on those loans from the cash flow we value. That cash flow already counted the interest on the loans but never saw their losses. We found this while researching PayPal. It lowered PayPal's value but did not change which names made the cut.
+
+## Update — NetScout dropped after a closer look (posted December 7, 2026)
+
+One of the five names we kept, NetScout, did not survive our review. Part of the cash flow in the year we started from was timing, mostly customers paying further ahead each year, not money the business earns. Measured by what it earns, our value fell from about $46 to about $38, close to the price, so we passed. An independent AI reviewer, told nothing of our concern, reached the same verdict. We then checked the other four names we kept for the same pattern. None of their values rests on cash flow lifted this way; PayPal's had already been taken out in our December 3 recheck. [What we caught, and how](/blog/ntct-cash-before-revenue-december-2026).
